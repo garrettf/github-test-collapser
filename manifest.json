@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Test Diff Collapser",
+  "version": "1.0.0",
+  "description": "Automatically collapses .test.ts and .test.tsx files in GitHub pull request and compare diffs.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*/*/compare/*",
+        "https://github.com/*/*/pull/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
